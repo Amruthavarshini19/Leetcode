@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1854-maximum-population-year](https://github.com/Amruthavarshini19/Leetcode/tree/master/1854-maximum-population-year) |
 | [2007-find-original-array-from-doubled-array](https://github.com/Amruthavarshini19/Leetcode/tree/master/2007-find-original-array-from-doubled-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Amruthavarshini19/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Amruthavarshini19/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Amruthavarshini19/Leetcode/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/Amruthavarshini19/Leetcode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/Amruthavarshini19/Leetcode/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1094-car-pooling](https://github.com/Amruthavarshini19/Leetcode/tree/master/1094-car-pooling) |
 | [1854-maximum-population-year](https://github.com/Amruthavarshini19/Leetcode/tree/master/1854-maximum-population-year) |
+| [2256-minimum-average-difference](https://github.com/Amruthavarshini19/Leetcode/tree/master/2256-minimum-average-difference) |
 ## Binary Search
 |  |
 | ------- |
