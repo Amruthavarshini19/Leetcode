@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2097-valid-arrangement-of-pairs](https://github.com/Amruthavarshini19/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Amruthavarshini19/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Amruthavarshini19/Leetcode/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
+| [2295-replace-elements-in-an-array](https://github.com/Amruthavarshini19/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Amruthavarshini19/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/Amruthavarshini19/Leetcode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/Amruthavarshini19/Leetcode/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1054-distant-barcodes](https://github.com/Amruthavarshini19/Leetcode/tree/master/1054-distant-barcodes) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/Amruthavarshini19/Leetcode/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [2007-find-original-array-from-doubled-array](https://github.com/Amruthavarshini19/Leetcode/tree/master/2007-find-original-array-from-doubled-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Amruthavarshini19/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Amruthavarshini19/Leetcode/tree/master/2301-match-substring-after-replacement) |
 ## Design
 |  |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/Amruthavarshini19/Leetcode/tree/master/1094-car-pooling) |
+| [2295-replace-elements-in-an-array](https://github.com/Amruthavarshini19/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Amruthavarshini19/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
 |  |
