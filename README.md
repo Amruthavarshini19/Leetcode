@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/Amruthavarshini19/Leetcode/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/Amruthavarshini19/Leetcode/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
 | [1854-maximum-population-year](https://github.com/Amruthavarshini19/Leetcode/tree/master/1854-maximum-population-year) |
+| [1992-find-all-groups-of-farmland](https://github.com/Amruthavarshini19/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2007-find-original-array-from-doubled-array](https://github.com/Amruthavarshini19/Leetcode/tree/master/2007-find-original-array-from-doubled-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Amruthavarshini19/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Amruthavarshini19/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -290,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0814-binary-tree-pruning](https://github.com/Amruthavarshini19/Leetcode/tree/master/0814-binary-tree-pruning) |
 | [0886-possible-bipartition](https://github.com/Amruthavarshini19/Leetcode/tree/master/0886-possible-bipartition) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/Amruthavarshini19/Leetcode/tree/master/1026-maximum-difference-between-node-and-ancestor) |
+| [1992-find-all-groups-of-farmland](https://github.com/Amruthavarshini19/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Amruthavarshini19/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Binary Tree
 |  |
@@ -328,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0617-merge-two-binary-trees](https://github.com/Amruthavarshini19/Leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Amruthavarshini19/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0886-possible-bipartition](https://github.com/Amruthavarshini19/Leetcode/tree/master/0886-possible-bipartition) |
+| [1992-find-all-groups-of-farmland](https://github.com/Amruthavarshini19/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
@@ -371,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Amruthavarshini19/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/Amruthavarshini19/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Amruthavarshini19/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Eulerian Circuit
 |  |
