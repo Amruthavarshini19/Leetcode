@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/Amruthavarshini19/Leetcode/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/Amruthavarshini19/Leetcode/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
 | [1854-maximum-population-year](https://github.com/Amruthavarshini19/Leetcode/tree/master/1854-maximum-population-year) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Amruthavarshini19/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Amruthavarshini19/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2007-find-original-array-from-doubled-array](https://github.com/Amruthavarshini19/Leetcode/tree/master/2007-find-original-array-from-doubled-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Amruthavarshini19/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Amruthavarshini19/Leetcode/tree/master/0455-assign-cookies) |
 | [0763-partition-labels](https://github.com/Amruthavarshini19/Leetcode/tree/master/0763-partition-labels) |
 | [0917-reverse-only-letters](https://github.com/Amruthavarshini19/Leetcode/tree/master/0917-reverse-only-letters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Amruthavarshini19/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Amruthavarshini19/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Amruthavarshini19/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Quicksort
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0917-reverse-only-letters](https://github.com/Amruthavarshini19/Leetcode/tree/master/0917-reverse-only-letters) |
 | [1143-longest-common-subsequence](https://github.com/Amruthavarshini19/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [1844-replace-all-digits-with-characters](https://github.com/Amruthavarshini19/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Amruthavarshini19/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Amruthavarshini19/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/Amruthavarshini19/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Amruthavarshini19/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
