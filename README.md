@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2007-find-original-array-from-doubled-array](https://github.com/Amruthavarshini19/Leetcode/tree/master/2007-find-original-array-from-doubled-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Amruthavarshini19/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Amruthavarshini19/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Amruthavarshini19/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Amruthavarshini19/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Amruthavarshini19/Leetcode/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2295-replace-elements-in-an-array](https://github.com/Amruthavarshini19/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0445-add-two-numbers-ii](https://github.com/Amruthavarshini19/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0853-car-fleet](https://github.com/Amruthavarshini19/Leetcode/tree/master/0853-car-fleet) |
+| [2104-sum-of-subarray-ranges](https://github.com/Amruthavarshini19/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Amruthavarshini19/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bit Manipulation
 |  |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0853-car-fleet](https://github.com/Amruthavarshini19/Leetcode/tree/master/0853-car-fleet) |
+| [2104-sum-of-subarray-ranges](https://github.com/Amruthavarshini19/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Greedy
 |  |
 | ------- |
