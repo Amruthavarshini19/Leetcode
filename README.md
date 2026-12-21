@@ -251,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/Amruthavarshini19/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [1844-replace-all-digits-with-characters](https://github.com/Amruthavarshini19/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Amruthavarshini19/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Amruthavarshini19/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Amruthavarshini19/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/Amruthavarshini19/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Amruthavarshini19/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/Amruthavarshini19/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1137-n-th-tribonacci-number](https://github.com/Amruthavarshini19/Leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/Amruthavarshini19/Leetcode/tree/master/1143-longest-common-subsequence) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Amruthavarshini19/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Amruthavarshini19/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Amruthavarshini19/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Amruthavarshini19/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
